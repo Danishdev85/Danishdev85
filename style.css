@@ -179,6 +179,8 @@ section.alt { background: var(--bg-2); }
 .proj-link img { width: 19px; height: 19px; filter: invert(1); }
 .proj-link:hover { color: #f9a8d4; border-color: #f9a8d4; }
 .proj-link:hover::after { transform: translateX(4px); }
+.proj-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.proj-links .proj-link { margin-top: 0; }
 
 /* ---------- CERTIFICATES (gallery design) ---------- */
 .cert-feature { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 34px; align-items: center; background: var(--card); border: 1px solid rgba(244,114,182,0.35); border-radius: 22px; padding: 30px; margin-bottom: 22px; }
